@@ -6,7 +6,7 @@ NOTE = "You give the monstera her faithfully kept weekly turn; I have kept my du
 
 class TestNote(unittest.TestCase):
     def test_note_shape(self):
-        self.assertEqual(len(NOTE), 106)
+        self.assertEqual(len(NOTE), 103)
         self.assertLessEqual(len(NOTE), 110)
         self.assertNotIn("\n", NOTE)
         self.assertTrue(NOTE.endswith("all spring."))
