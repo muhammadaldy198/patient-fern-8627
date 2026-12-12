@@ -6,7 +6,7 @@ no trailing newline.
 """
 import os
 
-NOTE = "You quarter-turn the monstera faithfully every week; I have greeted you dusty-side first since spring."
+NOTE = "You give the monstera her faithfully kept weekly turn; I have kept my dusty side toward you all spring."
 
 
 def main() -> None:

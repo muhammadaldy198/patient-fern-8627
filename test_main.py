@@ -1,15 +1,15 @@
 import os
 import unittest
 
-NOTE = "You quarter-turn the monstera faithfully every week; I have greeted you dusty-side first since spring."
+NOTE = "You give the monstera her faithfully kept weekly turn; I have kept my dusty side toward you all spring."
 
 
 class TestNote(unittest.TestCase):
     def test_note_shape(self):
-        self.assertEqual(len(NOTE), 102)
+        self.assertEqual(len(NOTE), 106)
         self.assertLessEqual(len(NOTE), 110)
         self.assertNotIn("\n", NOTE)
-        self.assertTrue(NOTE.endswith("since spring."))
+        self.assertTrue(NOTE.endswith("all spring."))
 
     def test_main_writes_note_verbatim(self):
         import main
